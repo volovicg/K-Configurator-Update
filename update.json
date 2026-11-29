@@ -39,7 +39,7 @@
   "download_size_win": 85318048,
   "download_sha256_beta_mac_pkg": "984ae498999f75ac02b38eaadbd5bf73598da3cd8674d824c0a9e442aa94ddde",
   "download_size_beta_mac_pkg": 121986802,
-  "feed_serial": 1795974595,
+  "feed_serial": 1795974644,
   "notes_mac": "November 29th 2026\nVersion 13.18.23 (stable) / 13.19.23 (beta)\n**********************\nNEW!\n* Score Editor: pick from 10 music fonts in Page Layout, including bolder and jazz styles. (K,R)\n* Score Editor: every line keeps the same treble-to-bass spacing, and the pages look alike. (K,R)\n* Live Scoring: better chord spelling, and lyrics stay on the right notes when you retype a line. (K,R)\n* Score Editor: Space and Record no longer stop playback by accident. (K,R)\n* Tree: a drop now asks before it replaces anything outside the row you dropped on. (K,R)\n* Live Editor: the register box and the Write/Save button always show the current tone and program. (R)\n* Register Arranger: Set Section Active now follows the FISA's left-hand rules. (K)\n* Fixed an issue when closing with unsaved work and then pressing Cancel. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.23",
   "notes_win": "November 29th 2026\nVersion 13.18.23 (stable) / 13.19.23 (beta)\n**********************\nNEW!\n* Score Editor: pick from 10 music fonts in Page Layout, including bolder and jazz styles. (K,R)\n* Score Editor: every line keeps the same treble-to-bass spacing, and the pages look alike. (K,R)\n* Live Scoring: better chord spelling, and lyrics stay on the right notes when you retype a line. (K,R)\n* Score Editor: Space and Record no longer stop playback by accident. (K,R)\n* Tree: a drop now asks before it replaces anything outside the row you dropped on. (K,R)\n* Live Editor: the register box and the Write/Save button always show the current tone and program. (R)\n* Register Arranger: Set Section Active now follows the FISA's left-hand rules. (K)\n* Fixed an issue when closing with unsaved work and then pressing Cancel. (K,R)\n* See Help->Show Release Notes for More...",
@@ -54,5 +54,6 @@
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.dmg",
   "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.pkg",
   "download_mirror_mac": "https://updates.k-configurator.com/files/K-Configurator-13.18.23.dmg",
-  "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.23.pkg"
+  "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.23.pkg",
+  "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.23.exe"
 }
