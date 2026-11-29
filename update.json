@@ -39,7 +39,7 @@
   "download_size_win": 84179704,
   "download_sha256_beta_mac_pkg": "984ae498999f75ac02b38eaadbd5bf73598da3cd8674d824c0a9e442aa94ddde",
   "download_size_beta_mac_pkg": 121986802,
-  "feed_serial": 1795968169,
+  "feed_serial": 1795968202,
   "notes_mac": "November 28th 2026\nVersion 13.18.22 (stable) / 13.19.22 (beta)\n**********************\nNEW!\n* SET File Editor: register names update after every Apply. (R)\n* SET File Editor: \"discard your changes\" in Import Register now really discards. (R)\n* Export / Import Single Set opens in the folder you last used on the stick. (K,R)\n* Live Editor: the Write/Save button now says exactly what it will save. (R)\n* K-Editor (beta users): register names update after Apply, and drum, reed and left-hand settings follow the FISA's own rules. (K)\n* Score Editor: Import MIDI File fits small screens; quick legato runs no longer stack notes. (K,R)\n* Fixed an issue when quitting while an update was offered. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.22",
   "notes_win": "November 28th 2026\nVersion 13.18.22 (stable) / 13.19.22 (beta)\n**********************\nNEW!\n* SET File Editor: register names update after every Apply. (R)\n* SET File Editor: \"discard your changes\" in Import Register now really discards. (R)\n* Export / Import Single Set opens in the folder you last used on the stick. (K,R)\n* Live Editor: the Write/Save button now says exactly what it will save. (R)\n* K-Editor (beta users): register names update after Apply, and drum, reed and left-hand settings follow the FISA's own rules. (K)\n* Score Editor: Import MIDI File fits small screens; quick legato runs no longer stack notes. (K,R)\n* Fixed an issue when quitting while an update was offered. (K,R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.22.exe",
   "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.19.23.exe",
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.AppImage",
-  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.deb"
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.deb",
+  "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.dmg",
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.23.pkg"
 }
