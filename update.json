@@ -39,7 +39,7 @@
   "download_size_win": 85548624,
   "download_sha256_beta_mac_pkg": "28faf478607a7afe6103789d8b38a570199498266dd829dbdea4415475a75226",
   "download_size_beta_mac_pkg": 122474011,
-  "feed_serial": 1796029721,
+  "feed_serial": 1796029744,
   "notes_mac": "November 30th 2026\nVersion 13.18.24 (stable) / 13.19.24 (beta)\n**********************\nNEW!\n* Live Editor: * marks registers with unapplied changes. (R)\n* K-Editor (beta users): Volume rows follow the register. (K)\n* Audio Record: shows when the FISA is ready. (K)\n* Score Editor: joining lyric words shows the result. (K,R)\n* Score Editor: MIDI Monitor messages stay on top. (K,R)\n* Score Editor: shows the connected accordion, even if plugged in later. (K,R)\n* Live Editor: says why the last right-hand section stays on. (R)\n* Live Editor: Save System Settings sits next to Send to Accordion. (R)\n* Switching pages no longer lets a stray key change a setting. (K,R)\n* After an unfinished start, the newer version is offered at once. (K,R)\n* Fixed an issue when printing on Windows to a printer that is off. (K,R)\n* Fixed an issue when saving over Bluetooth. (R)\n* Fixed an issue when recording was interrupted in the Score Editor. (K,R)\n* Fixed an issue when ticking a Live Editor Preview option. (R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.24",
   "notes_win": "November 30th 2026\nVersion 13.18.24 (stable) / 13.19.24 (beta)\n**********************\nNEW!\n* Live Editor: * marks registers with unapplied changes. (R)\n* K-Editor (beta users): Volume rows follow the register. (K)\n* Audio Record: shows when the FISA is ready. (K)\n* Score Editor: joining lyric words shows the result. (K,R)\n* Score Editor: MIDI Monitor messages stay on top. (K,R)\n* Score Editor: shows the connected accordion, even if plugged in later. (K,R)\n* Live Editor: says why the last right-hand section stays on. (R)\n* Live Editor: Save System Settings sits next to Send to Accordion. (R)\n* Switching pages no longer lets a stray key change a setting. (K,R)\n* After an unfinished start, the newer version is offered at once. (K,R)\n* Fixed an issue when printing on Windows to a printer that is off. (K,R)\n* Fixed an issue when saving over Bluetooth. (R)\n* Fixed an issue when recording was interrupted in the Score Editor. (K,R)\n* Fixed an issue when ticking a Live Editor Preview option. (R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.24.deb",
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.24.exe",
   "download_mirror_mac": "https://updates.k-configurator.com/files/K-Configurator-13.18.24.dmg",
-  "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.24.pkg"
+  "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.24.pkg",
+  "download_mirror_linux": "https://updates.k-configurator.com/files/K-Configurator-13.18.24.AppImage",
+  "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-13.18.24.deb"
 }
