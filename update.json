@@ -39,7 +39,7 @@
   "download_size_win": 85927352,
   "download_sha256_beta_mac_pkg": "c241aaa6913e422c2daaf5e09174a844725194fe5b9e3e5c0fae15a850f74854",
   "download_size_beta_mac_pkg": 123634685,
-  "feed_serial": 1796151801,
+  "feed_serial": 1796151838,
   "notes_mac": "December 1st 2026\nVersion 13.18.25 (stable) / 13.19.25 (beta)\n**********************\nNEW!\n* Connect over Bluetooth when no USB accordion is found. (R)\n* Switching between USB and Bluetooth reconnects by itself. (R)\n* Preferences: Bluetooth help when a WIDI is plugged in. (R)\n* .UPL save names the USB drive used. (R)\n* FISA chip: shows \"FISA found — Connect…\". (K)\n* FISA Bluetooth: Timing offset default −60 ms. (K)\n* Update window opens over the app. (K,R)\n* Windows shutdown no longer stops on \"Unsaved Changes\". (K,R)\n* Fixed an issue when closing the Live Editor during a save. (R)\n* Fixed an issue when saving over Bluetooth. (R)\n* Fixed an issue when dragging in the Live Editor sidebar. (R)\n* Fixed an issue when undoing a re-recording in the Score Editor. (K,R)\n* Fixed an issue when quitting right after starting. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.25",
   "notes_win": "December 1st 2026\nVersion 13.18.25 (stable) / 13.19.25 (beta)\n**********************\nNEW!\n* Connect over Bluetooth when no USB accordion is found. (R)\n* Switching between USB and Bluetooth reconnects by itself. (R)\n* Preferences: Bluetooth help when a WIDI is plugged in. (R)\n* .UPL save names the USB drive used. (R)\n* FISA chip: shows \"FISA found — Connect…\". (K)\n* FISA Bluetooth: Timing offset default −60 ms. (K)\n* Update window opens over the app. (K,R)\n* Windows shutdown no longer stops on \"Unsaved Changes\". (K,R)\n* Fixed an issue when closing the Live Editor during a save. (R)\n* Fixed an issue when saving over Bluetooth. (R)\n* Fixed an issue when dragging in the Live Editor sidebar. (R)\n* Fixed an issue when undoing a re-recording in the Score Editor. (K,R)\n* Fixed an issue when quitting right after starting. (K,R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.19.25.exe",
   "download_mirror_mac": "https://updates.k-configurator.com/files/K-Configurator-13.18.25.dmg",
   "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.25.pkg",
-  "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.25.exe"
+  "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.25.exe",
+  "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.26.dmg",
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.26.pkg"
 }
