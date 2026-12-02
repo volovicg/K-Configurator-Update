@@ -39,7 +39,7 @@
   "download_size_win": 86638440,
   "download_sha256_beta_mac_pkg": "f4ef3344b191174697a0c3f32cbdefa913d525afcac62f670cde0c256e19e644",
   "download_size_beta_mac_pkg": 124772995,
-  "feed_serial": 1796217996,
+  "feed_serial": 1796218042,
   "notes_mac": "December 2nd 2026\nVersion 13.18.27 (stable) / 13.19.27 (beta)\n**********************\nNEW!\n* Import Register copies the register exactly. (R)\n* R-Editor: the Apply button at the bottom applies the page like its own Apply. (R)\n* Live Editor: \"Read the Tone Lists Again\"; over Bluetooth the saved lists are used. (R)\n* SET File Editor opens without waiting for a slow folder. (R)\n* Score Editor: a recovery copy is kept for every undone recording. (K,R)\n* Score Editor: the empty page's title and styles are saved with the session. (K,R)\n* Score Editor: deleting many notes is faster. (K,R)\n* Score Editor: the small staff shows the score's time signature. (K,R)\n* MIDI import starts with bass & chord buttons only when they fit the row. (R)\n* An open question no longer stops the app from quitting at shutdown. (K,R)\n* Fixed an issue when dragging a Stradella bass note in the Score Editor. (K,R)\n* Fixed an issue when choosing an accordion with none connected. (R)\n* MIDI Monitor and players wait while the accordion is saving. (R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.27",
   "notes_win": "December 2nd 2026\nVersion 13.18.27 (stable) / 13.19.27 (beta)\n**********************\nNEW!\n* Import Register copies the register exactly. (R)\n* R-Editor: the Apply button at the bottom applies the page like its own Apply. (R)\n* Live Editor: \"Read the Tone Lists Again\"; over Bluetooth the saved lists are used. (R)\n* SET File Editor opens without waiting for a slow folder. (R)\n* Score Editor: a recovery copy is kept for every undone recording. (K,R)\n* Score Editor: the empty page's title and styles are saved with the session. (K,R)\n* Score Editor: deleting many notes is faster. (K,R)\n* Score Editor: the small staff shows the score's time signature. (K,R)\n* MIDI import starts with bass & chord buttons only when they fit the row. (R)\n* An open question no longer stops the app from quitting at shutdown. (K,R)\n* Fixed an issue when dragging a Stradella bass note in the Score Editor. (K,R)\n* Fixed an issue when choosing an accordion with none connected. (R)\n* MIDI Monitor and players wait while the accordion is saving. (R)\n* See Help->Show Release Notes for More...",
@@ -52,5 +52,8 @@
   "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.27.pkg",
   "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.19.27.exe",
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.27.AppImage",
-  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.27.deb"
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.27.deb",
+  "download_mirror_mac": "https://updates.k-configurator.com/files/K-Configurator-13.18.27.dmg",
+  "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.27.pkg",
+  "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.27.exe"
 }
