@@ -39,7 +39,7 @@
   "download_size_win": 87647992,
   "download_sha256_beta_mac_pkg": "3c164100b20c40d9b115b4b95b9caf94d7c833a4c01bc2809dd6c586fd82e115",
   "download_size_beta_mac_pkg": 127468972,
-  "feed_serial": 1796532154,
+  "feed_serial": 1796532178,
   "notes_mac": "December 4th 2026\nVersion 13.18.31 (stable) / 13.19.31 (beta)\n**********************\nNEW!\n* Convert FR-8X programs for an FR-4X: right-click a bank › Import / Export › Convert to FR-4X (New File). (R)\n* Live Editor: following presses on the accordion's panel no longer jumps back to the program before. (R)\n* Live Editor: Ctrl+Shift+B works like Ctrl+B, and changes in the MFX panel can be undone. (R)\n* Choosing the wrong import for a file now tells you which import to use. (R)\n* Score Editor: swing is written the same way through a whole take, also in 2/4. (K,R)\n* Score Editor: a quick run ending on the \"and\" keeps its last note there. (K,R)\n* Score Editor: a 2/4 count-in counts two bars, and one ⌘Z undoes a late-entry take. (K,R)\n* FISA: a take plays through the FISA when one is connected. (K)\n* Linux on ChromeOS: a USB stick shared with Linux appears in the drive list. (K,R)\n* Connect over Bluetooth says what works when Windows gives the adapter no MIDI port. (R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.31",
   "notes_win": "December 4th 2026\nVersion 13.18.31 (stable) / 13.19.31 (beta)\n**********************\nNEW!\n* Convert FR-8X programs for an FR-4X: right-click a bank › Import / Export › Convert to FR-4X (New File). (R)\n* Live Editor: following presses on the accordion's panel no longer jumps back to the program before. (R)\n* Live Editor: Ctrl+Shift+B works like Ctrl+B, and changes in the MFX panel can be undone. (R)\n* Choosing the wrong import for a file now tells you which import to use. (R)\n* Score Editor: swing is written the same way through a whole take, also in 2/4. (K,R)\n* Score Editor: a quick run ending on the \"and\" keeps its last note there. (K,R)\n* Score Editor: a 2/4 count-in counts two bars, and one ⌘Z undoes a late-entry take. (K,R)\n* FISA: a take plays through the FISA when one is connected. (K)\n* Linux on ChromeOS: a USB stick shared with Linux appears in the drive list. (K,R)\n* Connect over Bluetooth says what works when Windows gives the adapter no MIDI port. (R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_linux": "https://updates.k-configurator.com/files/K-Configurator-13.18.31.AppImage",
   "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-13.18.31.deb",
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.32.dmg",
-  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.32.pkg"
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.32.pkg",
+  "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.32.AppImage",
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.32.deb"
 }
