@@ -39,7 +39,7 @@
   "download_size_win": 87924696,
   "download_sha256_beta_mac_pkg": "44e4aa58a2440089285978f98848d926606a6acc0258f9004508a9dca86d09ee",
   "download_size_beta_mac_pkg": 127818196,
-  "feed_serial": 1796633835,
+  "feed_serial": 1796633861,
   "notes_mac": "December 5th 2026\nVersion 13.18.32 (stable) / 13.19.32 (beta)\n**********************\nNEW!\n* FR-4X over Bluetooth: Read Packs now brings in your full sound list, even through a Bluetooth adapter. (R)\n* Windows: after the computer wakes from sleep, the accordion reconnects by itself. (R)\n* Convert to FR-4X now carries over the Scale Part and the dynamic mode too. (R)\n* Connect over Bluetooth finds even more Bluetooth MIDI adapters. (R)\n* Clone Current Backup runs in the background, with a progress bar and Cancel. (K)\n* Mac: files saved to a USB stick stay clean, with no extra hidden files beside them. (K,R)\n* Audio Editor: turn on the metronome right from the Record menu, and quiet takes play back at a natural level. (K,R)\n* USB Speed Test: now with a Cancel button, and it shows your stick's USB version on a Mac. (K,R)\n* Linux: the in-app update shows you exactly how to finish installing. (K,R)\n* FISA: the connection button shows \"connected\" while you record in the MIDI Monitor. (K)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.32",
   "notes_win": "December 5th 2026\nVersion 13.18.32 (stable) / 13.19.32 (beta)\n**********************\nNEW!\n* FR-4X over Bluetooth: Read Packs now brings in your full sound list, even through a Bluetooth adapter. (R)\n* Windows: after the computer wakes from sleep, the accordion reconnects by itself. (R)\n* Convert to FR-4X now carries over the Scale Part and the dynamic mode too. (R)\n* Connect over Bluetooth finds even more Bluetooth MIDI adapters. (R)\n* Clone Current Backup runs in the background, with a progress bar and Cancel. (K)\n* Mac: files saved to a USB stick stay clean, with no extra hidden files beside them. (K,R)\n* Audio Editor: turn on the metronome right from the Record menu, and quiet takes play back at a natural level. (K,R)\n* USB Speed Test: now with a Cancel button, and it shows your stick's USB version on a Mac. (K,R)\n* Linux: the in-app update shows you exactly how to finish installing. (K,R)\n* FISA: the connection button shows \"connected\" while you record in the MIDI Monitor. (K)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_linux": "https://updates.k-configurator.com/files/K-Configurator-13.18.32.AppImage",
   "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-13.18.32.deb",
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.33.dmg",
-  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.33.pkg"
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.33.pkg",
+  "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.33.AppImage",
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.33.deb"
 }
