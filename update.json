@@ -39,7 +39,7 @@
   "download_size_win": 88085368,
   "download_sha256_beta_mac_pkg": "04575d043b4d46f29641a56d5b934f4fcb9f18de42cce67cfe101f7b84408fae",
   "download_size_beta_mac_pkg": 128190121,
-  "feed_serial": 1796701494,
+  "feed_serial": 1796701520,
   "notes_mac": "December 6th 2026\nVersion 13.18.33 (stable) / 13.19.33 (beta)\n**********************\nNEW!\n* Fixed slow Live Editor loading over Bluetooth (WIDI). (R)\n* Faster, more reliable sending and section buttons over Bluetooth. (R)\n* Fixed FR-8X saves over Bluetooth stalling. (R)\n* The 8X/4X label now updates when you choose an accordion. (R)\n* Fixed the Bluetooth window freezing on Windows when the device is off. (R)\n* Fixed the Score Editor page size changing between redraws. (R)",
   "notes_mac_version": "13.18.33",
   "notes_win": "December 6th 2026\nVersion 13.18.33 (stable) / 13.19.33 (beta)\n**********************\nNEW!\n* Fixed slow Live Editor loading over Bluetooth (WIDI). (R)\n* Faster, more reliable sending and section buttons over Bluetooth. (R)\n* Fixed FR-8X saves over Bluetooth stalling. (R)\n* The 8X/4X label now updates when you choose an accordion. (R)\n* Fixed the Bluetooth window freezing on Windows when the device is off. (R)\n* Fixed the Score Editor page size changing between redraws. (R)",
@@ -53,5 +53,7 @@
   "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-13.18.33.deb",
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.33.exe",
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.34.dmg",
-  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.34.pkg"
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.34.pkg",
+  "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.34.AppImage",
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.34.deb"
 }
