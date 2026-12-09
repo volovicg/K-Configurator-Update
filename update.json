@@ -39,7 +39,7 @@
   "download_size_win": 88326952,
   "download_sha256_beta_mac_pkg": "207393539389b4af570d3b39c287dbba299d55e0041e348dca13c54a3a651d52",
   "download_size_beta_mac_pkg": 128983584,
-  "feed_serial": 1796851050,
+  "feed_serial": 1796851086,
   "notes_mac": "December 7th 2026\nVersion 13.18.34 (stable) / 13.19.34 (beta)\n**********************\nNEW!\n* Fixed playing a recording to the accordion over Bluetooth. (R)\n* Fixed \"Read Packs\" over Bluetooth right after the accordion is switched on. (R)\n* The Bluetooth connect window no longer offers the computer's own software synthesizer as an accordion. (R)\n* A song name placed at the bottom of a Score Editor page now stays in place when the session is reopened. (K,R)\n* Windows: after a new installation, the first window now opens in front. (K,R)\n* Windows: an update no longer starts a second installer while one is already running. (K,R)\n* Format Selected USB now shows the stick's name and size, and refuses if the stick was swapped. (K,R)\n* Open Two Backups: the list can be refreshed and says why the chosen backup is not listed. (K)\n* Improved USB stick clean-up. (K,R)",
   "notes_mac_version": "13.18.34",
   "notes_win": "December 7th 2026\nVersion 13.18.34 (stable) / 13.19.34 (beta)\n**********************\nNEW!\n* Fixed playing a recording to the accordion over Bluetooth. (R)\n* Fixed \"Read Packs\" over Bluetooth right after the accordion is switched on. (R)\n* The Bluetooth connect window no longer offers the computer's own software synthesizer as an accordion. (R)\n* A song name placed at the bottom of a Score Editor page now stays in place when the session is reopened. (K,R)\n* Windows: after a new installation, the first window now opens in front. (K,R)\n* Windows: an update no longer starts a second installer while one is already running. (K,R)\n* Format Selected USB now shows the stick's name and size, and refuses if the stick was swapped. (K,R)\n* Open Two Backups: the list can be refreshed and says why the chosen backup is not listed. (K)\n* Improved USB stick clean-up. (K,R)",
@@ -53,5 +53,7 @@
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.34.exe",
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.35.AppImage",
   "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.35.deb",
-  "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.19.35.exe"
+  "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.19.35.exe",
+  "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.36.dmg",
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.36.pkg"
 }
