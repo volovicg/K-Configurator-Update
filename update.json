@@ -39,7 +39,7 @@
   "download_size_win": 88774960,
   "download_sha256_beta_mac_pkg": "21db611ff129ac4dab39e70f12d06715a0c5bf8c9d37cb4ef2d43f007f5deee6",
   "download_size_beta_mac_pkg": 130029017,
-  "feed_serial": 1796953396,
+  "feed_serial": 1796953434,
   "notes_mac": "December 9th 2026\nVersion 13.18.36 (stable) / 13.19.36 (beta)\n**********************\nNEW!\n* Preview now plays drum links at the same volume the accordion uses. (R)\n* Improved Bluetooth connection reliability. (R)\n* Bluetooth bridges named after a paired accordion (such as an ESP32 bridge) can now be chosen in \"Connect over Bluetooth…\". (R)\n* Live Editor: fixed a case where closing did not ask about unsaved changes. (R)\n* 8X/4X/EVO menu: a \"Back Up All User Programs…\" entry is now always shown. (R)\n* Help: the \"Getting Started\" guides can now be reopened at any time. (K,R)\n* Exporting and importing Roland files and Korg banks now runs in the background. (K,R)\n* Score Editor: smoother Fit on long scores. (K,R)\n* Score Editor: improved time-signature display, with a hint that explains the two numbers. (K,R)\n* Score Editor: your \"Play through\" choice is now remembered. (K,R)\n* The MIDI Monitor uses less computer power while the Score Editor covers it. (K,R)\n* Clearer messages when checking for updates. (K,R)\n* Windows: clearer installer messages during updates. (K,R)",
   "notes_mac_version": "13.18.36",
   "notes_win": "December 9th 2026\nVersion 13.18.36 (stable) / 13.19.36 (beta)\n**********************\nNEW!\n* Preview now plays drum links at the same volume the accordion uses. (R)\n* Improved Bluetooth connection reliability. (R)\n* Bluetooth bridges named after a paired accordion (such as an ESP32 bridge) can now be chosen in \"Connect over Bluetooth…\". (R)\n* Live Editor: fixed a case where closing did not ask about unsaved changes. (R)\n* 8X/4X/EVO menu: a \"Back Up All User Programs…\" entry is now always shown. (R)\n* Help: the \"Getting Started\" guides can now be reopened at any time. (K,R)\n* Exporting and importing Roland files and Korg banks now runs in the background. (K,R)\n* Score Editor: smoother Fit on long scores. (K,R)\n* Score Editor: improved time-signature display, with a hint that explains the two numbers. (K,R)\n* Score Editor: your \"Play through\" choice is now remembered. (K,R)\n* The MIDI Monitor uses less computer power while the Score Editor covers it. (K,R)\n* Clearer messages when checking for updates. (K,R)\n* Windows: clearer installer messages during updates. (K,R)",
@@ -53,5 +53,7 @@
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.36.exe",
   "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.19.37.exe",
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.37.AppImage",
-  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.37.deb"
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.37.deb",
+  "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.38.dmg",
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.38.pkg"
 }
