@@ -39,7 +39,7 @@
   "download_size_win": 89232520,
   "download_sha256_beta_mac_pkg": "e20dca3c730e41a487803444b124ca6722c2b6ecfbf72c1b4349058442a246d1",
   "download_size_beta_mac_pkg": 130257187,
-  "feed_serial": 1797020069,
+  "feed_serial": 1797020100,
   "notes_mac": "December 11th 2026\nVersion 13.18.39 (stable) / 13.19.39 (beta)\n**********************\nNEW!\n* Live Editor: a register name you type now shows in its list right away. (R)\n* Live Editor: Switch Mode now also works while a program or SET is being read. (R)\n* Live Editor: in full screen, Esc now only leaves full screen. (R)\n* The connection chip now shows when a Bluetooth adapter has stopped answering. (R)\n* Saving over Bluetooth is faster with some adapters. (R)\n* Score Editor: new Play > Play Last Recording (as played). (K,R)\n* Score Editor: a lyric word can now be dragged onto a held note. (K,R)\n* Score Editor: edit scores with words on held notes in this version or newer. (K,R)\n* Score Editor: lines no longer jump while you edit lyrics. (K,R)\n* Score Editor: more accurate chord names, triplets, sharps and flats. (K,R)\n* Score Editor: Print and PDF open faster. (K,R)\n* Clean the USB and Fix Audio Files now keep the files in a stick's Trash. (K,R)\n* Mac: scrolling now works right away after a menu closes. (K,R)\n* Clearer texts in Quick Help and tooltips. (K,R)\n* Updated translations. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.18.39",
   "notes_win": "December 11th 2026\nVersion 13.18.39 (stable) / 13.19.39 (beta)\n**********************\nNEW!\n* Live Editor: a register name you type now shows in its list right away. (R)\n* Live Editor: Switch Mode now also works while a program or SET is being read. (R)\n* Live Editor: in full screen, Esc now only leaves full screen. (R)\n* The connection chip now shows when a Bluetooth adapter has stopped answering. (R)\n* Saving over Bluetooth is faster with some adapters. (R)\n* Score Editor: new Play > Play Last Recording (as played). (K,R)\n* Score Editor: a lyric word can now be dragged onto a held note. (K,R)\n* Score Editor: edit scores with words on held notes in this version or newer. (K,R)\n* Score Editor: lines no longer jump while you edit lyrics. (K,R)\n* Score Editor: more accurate chord names, triplets, sharps and flats. (K,R)\n* Score Editor: Print and PDF open faster. (K,R)\n* Clean the USB and Fix Audio Files now keep the files in a stick's Trash. (K,R)\n* Mac: scrolling now works right away after a menu closes. (K,R)\n* Clearer texts in Quick Help and tooltips. (K,R)\n* Updated translations. (K,R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.18.39.pkg",
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-13.18.39.exe",
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.39.AppImage",
-  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.39.deb"
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.19.39.deb",
+  "download_mirror_linux": "https://updates.k-configurator.com/files/K-Configurator-13.18.39.AppImage",
+  "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-13.18.39.deb"
 }
