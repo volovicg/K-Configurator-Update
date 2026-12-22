@@ -39,7 +39,7 @@
   "download_size_win": 93162200,
   "download_sha256_beta_mac_pkg": "014447dfbfa8fe94aae408f17dc5ac60aabe79a664bbd0e2367c8fab5872c6e9",
   "download_size_beta_mac_pkg": 139429864,
-  "feed_serial": 1797947056,
+  "feed_serial": 1797947112,
   "notes_mac": "December 21st 2026\nVersion 13.19.5 (stable) / 13.20.5 (beta)\n**********************\nNEW!\n* Sound Templates is now available to everyone. (R)\n* On Windows, Bluetooth MIDI adapters now connect without an extra driver. (R)\n* Damaged programs or SETs can be replaced with defaults in the repair. (R)\n* Before an automatic repair, a copy of the file is kept in \"Originals before repair\". (R)\n* Support for FISA firmware 1.10: the new bass positions, Dugmetara and the Scottish musettes. (K)\n* Live Editor: when you paste, you can choose the register the program starts on. (R)\n* K-Configurator now says when another program is using the accordion, and waits for it. (R)\n\nFIXES\n* Fixed an issue where a program was not fully restored after playing a MIDI file. (R)\n* Fixed saving on Windows while the same file is open in a view (\"Access is denied\"). (R)\n* Fixed an issue on Windows while searching for the FISA over Bluetooth. (K)\n* Fixed a rare case where a slow reply from the accordion could put default values into a program. (R)\n* Write/Save now keeps the register you chose as the start register. (R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.19.5",
   "notes_win": "December 21st 2026\nVersion 13.19.5 (stable) / 13.20.5 (beta)\n**********************\nNEW!\n* Sound Templates is now available to everyone. (R)\n* On Windows, Bluetooth MIDI adapters now connect without an extra driver. (R)\n* Damaged programs or SETs can be replaced with defaults in the repair. (R)\n* Before an automatic repair, a copy of the file is kept in \"Originals before repair\". (R)\n* Support for FISA firmware 1.10: the new bass positions, Dugmetara and the Scottish musettes. (K)\n* Live Editor: when you paste, you can choose the register the program starts on. (R)\n* K-Configurator now says when another program is using the accordion, and waits for it. (R)\n\nFIXES\n* Fixed an issue where a program was not fully restored after playing a MIDI file. (R)\n* Fixed saving on Windows while the same file is open in a view (\"Access is denied\"). (R)\n* Fixed an issue on Windows while searching for the FISA over Bluetooth. (K)\n* Fixed a rare case where a slow reply from the accordion could put default values into a program. (R)\n* Write/Save now keeps the register you chose as the start register. (R)\n* See Help->Show Release Notes for More...",
@@ -54,5 +54,6 @@
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.6.AppImage",
   "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.6.deb",
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.6.dmg",
-  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.6.pkg"
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.6.pkg",
+  "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.20.6.exe"
 }
