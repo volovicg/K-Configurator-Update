@@ -39,7 +39,7 @@
   "download_size_win": 93737944,
   "download_sha256_beta_mac_pkg": "c45a2a1961e7c181989a7fcb0011bd3bc07b83bbc0ec5230f33a8860c6da16f0",
   "download_size_beta_mac_pkg": 142058946,
-  "feed_serial": 1798101603,
+  "feed_serial": 1798101631,
   "notes_mac": "December 23rd 2026\nVersion 13.19.8 (stable) / 13.20.8 (beta)\n**********************\nNEW!\n* Accordion and Bass & Chord editor: a new ALL checkbox sets all reeds to the same volume. (R)\n* Score Editor: press and drag anywhere on the page to select notes. (K,R)\n* Saving a program to the accordion is faster. (R)\n\nFIXES\n* Programs that were reset are no longer sent to the accordion. (R)\n* Fixed an issue where a recording could get lost after a long break. (K,R)\n* Fixed an issue when pressing Record again before a take was saved. (K,R)\n* Save as MIDI: a break of more than a minute becomes a few bars of rest. (K,R)\n* Score Editor: a session can now only be saved after the recording has stopped. (K,R)\n* After a lost connection, the SET editor shows what is really in the accordion. (R)\n* Light theme: labels and buttons are easier to read. (K,R)\n* Dual View: the two instrument views no longer cover each other. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "13.19.8",
   "notes_win": "December 23rd 2026\nVersion 13.19.8 (stable) / 13.20.8 (beta)\n**********************\nNEW!\n* Accordion and Bass & Chord editor: a new ALL checkbox sets all reeds to the same volume. (R)\n* Score Editor: press and drag anywhere on the page to select notes. (K,R)\n* Saving a program to the accordion is faster. (R)\n\nFIXES\n* Programs that were reset are no longer sent to the accordion. (R)\n* Fixed an issue where a recording could get lost after a long break. (K,R)\n* Fixed an issue when pressing Record again before a take was saved. (K,R)\n* Save as MIDI: a break of more than a minute becomes a few bars of rest. (K,R)\n* Score Editor: a session can now only be saved after the recording has stopped. (K,R)\n* After a lost connection, the SET editor shows what is really in the accordion. (R)\n* Light theme: labels and buttons are easier to read. (K,R)\n* Dual View: the two instrument views no longer cover each other. (K,R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-13.19.8.pkg",
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.9.dmg",
   "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.9.pkg",
-  "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.20.9.exe"
+  "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-13.20.9.exe",
+  "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.9.AppImage",
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-13.20.9.deb"
 }
