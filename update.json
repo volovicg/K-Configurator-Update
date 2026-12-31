@@ -39,7 +39,7 @@
   "download_size_win": 99081888,
   "download_sha256_beta_mac_pkg": "bd92dcf668d7fcf8c51e338acadc3133dd766b43c1de66afa6ccf823aba630a9",
   "download_size_beta_mac_pkg": 152793799,
-  "feed_serial": 1798753945,
+  "feed_serial": 1798753992,
   "notes_mac": "December 30th 2026\nVersion 14.0.4 (stable) / 14.1.4 (beta)\n**********************\nIMPROVEMENTS\n* Live Editor: what you see now matches your accordion, even after an interrupted import. (R)\n* Live Editor: press a register on your accordion and the editor follows right away. (R)\n* FR-4X: the app now tells you how your drums are saved when Free Bass is on. (R)\n* Sending programs to your accordion is now faster. (R)\n* Small screens: the pages are now easier to read and use, in every language. (R)\n* Drag and drop: fewer questions when you move programs and scenes. (K,R)\n* \"Connect...\" now connects to your FISA right away. (K)\n* Score Editor: cleaner notes when you transpose or record a passage again. (K,R)\n* MIDI Monitor: now shows the drums and the register names of the FR-1x. (R)\n* USB sticks: clearer messages, and no more empty folders. (K,R)\n* Mac and Windows: the app now opens and closes more smoothly. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "14.0.4",
   "notes_win": "December 30th 2026\nVersion 14.0.4 (stable) / 14.1.4 (beta)\n**********************\nIMPROVEMENTS\n* Live Editor: what you see now matches your accordion, even after an interrupted import. (R)\n* Live Editor: press a register on your accordion and the editor follows right away. (R)\n* FR-4X: the app now tells you how your drums are saved when Free Bass is on. (R)\n* Sending programs to your accordion is now faster. (R)\n* Small screens: the pages are now easier to read and use, in every language. (R)\n* Drag and drop: fewer questions when you move programs and scenes. (K,R)\n* \"Connect...\" now connects to your FISA right away. (K)\n* Score Editor: cleaner notes when you transpose or record a passage again. (K,R)\n* MIDI Monitor: now shows the drums and the register names of the FR-1x. (R)\n* USB sticks: clearer messages, and no more empty folders. (K,R)\n* Mac and Windows: the app now opens and closes more smoothly. (K,R)\n* See Help->Show Release Notes for More...",
@@ -54,5 +54,6 @@
   "download_mirror_linux": "https://updates.k-configurator.com/files/K-Configurator-14.0.4.AppImage",
   "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-14.0.4.deb",
   "download_mirror_beta_mac": "https://updates.k-configurator.com/files/K-Configurator-beta-14.1.5.dmg",
-  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-14.1.5.pkg"
+  "download_mirror_beta_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-beta-14.1.5.pkg",
+  "download_mirror_beta_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-beta-14.1.5.exe"
 }
