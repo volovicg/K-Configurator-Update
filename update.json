@@ -39,7 +39,7 @@
   "download_size_win": 99589120,
   "download_sha256_beta_mac_pkg": "bd92dcf668d7fcf8c51e338acadc3133dd766b43c1de66afa6ccf823aba630a9",
   "download_size_beta_mac_pkg": 152793799,
-  "feed_serial": 1798757206,
+  "feed_serial": 1798757235,
   "notes_mac": "December 31st 2026\nVersion 14.0.5 (stable) / 14.1.5 (beta)\n**********************\nIMPROVEMENTS\n* UPG Folder: \"Save to Accordion\" sends a program or a whole bank right from the folder. (R)\n* You can now back up the accordion's bank before you send a new one. (R)\n* FR-4X on a Mac: programs now go to your accordion faster over Bluetooth. (R)\n* EVO: the app now shows you how to import your programs from a USB stick. (R)\n* FISA: Play now moves the bellows just as you recorded them. (K)\n* Score Editor: a backup copy of your score now updates as you work. (K,R)\n* Score Editor: a chord you change now sounds just like the button on your accordion. (K,R)\n* On a Mac, a short USB break no longer ends your recording. (K,R)\n* Windows: titles and chord names now print clearly on every computer. (K,R)\n* USB sticks: the app keeps working, even while a stick is busy. (K,R)\n* The app now starts faster, also on a slower computer. (K,R)\n* See Help->Show Release Notes for More...",
   "notes_mac_version": "14.0.5",
   "notes_win": "December 31st 2026\nVersion 14.0.5 (stable) / 14.1.5 (beta)\n**********************\nIMPROVEMENTS\n* UPG Folder: \"Save to Accordion\" sends a program or a whole bank right from the folder. (R)\n* You can now back up the accordion's bank before you send a new one. (R)\n* FR-4X on a Mac: programs now go to your accordion faster over Bluetooth. (R)\n* EVO: the app now shows you how to import your programs from a USB stick. (R)\n* FISA: Play now moves the bellows just as you recorded them. (K)\n* Score Editor: a backup copy of your score now updates as you work. (K,R)\n* Score Editor: a chord you change now sounds just like the button on your accordion. (K,R)\n* On a Mac, a short USB break no longer ends your recording. (K,R)\n* Windows: titles and chord names now print clearly on every computer. (K,R)\n* USB sticks: the app keeps working, even while a stick is busy. (K,R)\n* The app now starts faster, also on a slower computer. (K,R)\n* See Help->Show Release Notes for More...",
@@ -53,5 +53,7 @@
   "download_mirror_mac_pkg": "https://updates.k-configurator.com/files/K-Configurator-14.0.5.pkg",
   "download_mirror_win": "https://updates.k-configurator.com/files/K-Configurator-Setup-signed-14.0.5.exe",
   "download_mirror_beta_linux": "https://updates.k-configurator.com/files/K-Configurator-beta-14.1.5.AppImage",
-  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-14.1.5.deb"
+  "download_mirror_beta_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-beta-14.1.5.deb",
+  "download_mirror_linux": "https://updates.k-configurator.com/files/K-Configurator-14.0.5.AppImage",
+  "download_mirror_linux_deb": "https://updates.k-configurator.com/files/K-Configurator-14.0.5.deb"
 }
